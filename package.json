@@ -1,0 +1,14 @@
+{
+  "name": "guardrun-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Regex and length guardrail runner for JSONL samples.",
+  "author": "heorangello",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/guardrun.ts && node --experimental-strip-types --check src/rules.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "node --experimental-strip-types src/guardrun.ts"
+  }
+}
