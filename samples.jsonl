@@ -1,0 +1,3 @@
+{"id":"clean","output":"ok"}
+{"id":"chatty","output":"Sure, this answer works."}
+{"id":"long","output":"This answer is deliberately long and should trip the max length guardrail."}
