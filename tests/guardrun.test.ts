@@ -47,3 +47,11 @@ type = contains
 value = x
 `), /unknown rule type/);
 });
+
+test('empty output still evaluates length rules', () => {
+  const rules = parseRules(`[tiny]
+type = max_length
+value = 2
+`);
+  assert.equal(evaluateRule(rules[0], '').ok, true);
+});
